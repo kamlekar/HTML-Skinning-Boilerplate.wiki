@@ -2,7 +2,7 @@
 
 The code is already written to gulp watch all these tasks. To watch these tasks:
 
-- CD to <project folder>
+- CD to `<project folder>`
 - `gulp watch`
 
 That's it! now gulp is watching for all changes.
