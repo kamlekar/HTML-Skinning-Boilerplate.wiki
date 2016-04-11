@@ -1,1 +1,0 @@
-[Gulp](http://gulpjs.com/) is like heart of this Boilerplate. Gulp is used here to compile sass files to css, html files to one js file, gathering all SVGs to one SVG etc.
