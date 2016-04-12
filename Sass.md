@@ -1,1 +1,0 @@
-Sass is a preprocessor of CSS. You can read more about it [here](http://sass-lang.com/). Here I included sass compiler which is using [gulp-sass](https://www.npmjs.com/package/gulp-sass) plugin.
