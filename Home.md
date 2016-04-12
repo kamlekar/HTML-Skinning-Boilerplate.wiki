@@ -107,13 +107,13 @@ Create a new file in `templates-pre` folder. Include the following skeleton stru
 
     {% set pageName = "page-name-here" %}
     {% extends "sections/_skeleton-content.html" %}
-    {% block include_header %}
+    {% block before_head_end %}
          <!-- content which should come in head tag (page specific) like external css file links -->
     {% end block %}
     {% block content %}
          <!-- page content here ->
     {% endblock %}
-    {% block include_footer %}
+    {% block before_body_end %}
          <!-- content which should come at the end of body tag (like scripts) -->
     {% endblock %}
 
