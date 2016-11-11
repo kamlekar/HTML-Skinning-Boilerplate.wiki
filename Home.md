@@ -57,7 +57,7 @@ Here is an example code which shows how to use SVG sprite sheet:
         </head>
         <body>
             <div class="logo">
-                <svg><use xlink:href="#logo"></use></svg>
+                <svg><use href="#logo"></use></svg>
             </div>
         </body>
     </html>
